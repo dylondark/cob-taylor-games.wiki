@@ -6,10 +6,12 @@
 * Setting Up Project In Qt Creator
 * Setting Up Project Filesystem
 ### Project Standards
+* Official Game Strings
+* File Standards/Structure
 * C++ Standards
 * QML Standards
 * Git Standards
-* File Standards/Structure
+* QMake Standards
 ### Program Maintenance
 * Program Structure
 * GitHub Actions Automatic Builds
