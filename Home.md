@@ -6,7 +6,7 @@
 * Setting Up Project In Qt Creator
 * Setting Up Project Filesystem
 ### Project Standards
-* Official Game Strings
+* [Official Game Strings](https://github.com/dylondark/cob-taylor-games/wiki/Official-Game-Strings)
 * File Standards/Structure
 * C++ Standards
 * QML Standards
