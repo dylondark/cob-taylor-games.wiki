@@ -7,11 +7,11 @@
 * Setting Up Project Filesystem
 ### Project Standards
 * [Official Game Strings](https://github.com/dylondark/cob-taylor-games/wiki/Official-Game-Strings)
-* File Standards/Structure
-* C++ Standards
-* QML Standards
-* Git Standards
-* QMake Standards
+* [File Standards/Structure](https://github.com/dylondark/cob-taylor-games/wiki/File-Standards-Structure)
+* [C++ Standards](https://github.com/dylondark/cob-taylor-games/wiki/CPP-Standards)
+* [QML Standards](https://github.com/dylondark/cob-taylor-games/wiki/QML-Standards)
+* [Git Standards](https://github.com/dylondark/cob-taylor-games/wiki/Git-Standards)
+* [QMake Standards](https://github.com/dylondark/cob-taylor-games/wiki/QMake-Standards)
 ### Program Maintenance
 * Program Structure
 * GitHub Actions Automatic Builds
