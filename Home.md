@@ -2,7 +2,7 @@
 
 ## Pages
 ### Setting up Code Environment
-* Installing Qt
+* [Installing Qt](https://github.com/dylondark/cob-taylor-games/wiki/Installing-Qt)
 * Setting Up Project In Qt Creator
 * Setting Up Project Filesystem
 ### Project Standards
