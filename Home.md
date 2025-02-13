@@ -17,6 +17,5 @@
 * GitHub Actions Automatic Builds
 * Porting to New Qt Versions
 ### Display Maintenance
-* General Usage Details
-* Updating Program on Display
+* [General Usage Details](https://github.com/dylondark/cob-taylor-games/wiki/General-Usage-Details)
 * Linux Environment Details
