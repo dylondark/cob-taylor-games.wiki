@@ -1,7 +1,7 @@
-## Exiting Kiosk
+# Exiting Kiosk
 The kiosk application can be exited by plugging in a keyboard to the machine and hitting **Ctrl+Q** on the menu of the display application. This will take you back to the login screen.
 
-## Logging In
+# Logging In
 In the bottom right (bottom left if rotated landscape) of the login screen there will be some text that says "Desktop Session: ...". Clicking this will bring up a drop down menu containing three options: 
 * **Kiosk (Wayland)**
 * **Plasma (Wayland)**
@@ -13,10 +13,10 @@ Choose **Kiosk (Wayland)** for the kiosk mode. Choose **Plasma (Wayland)** for t
 
 Note: **Plasma (X11)** is another desktop mode using older software and likely will not provide a good touchscreen interface, only use if there are issues with **Plasma (Wayland)**.
 
-## Updating System
+# Updating System
 The system should be updated and restarted at least once a month. There are two ways to update the system:
 
-### GUI (recommended)
+## GUI (recommended)
 1. Log into desktop mode.
 2. Find the update icon in the system tray and click it. If it is not appearing in the tray you may need to click the arrow to show more.
 
@@ -30,7 +30,7 @@ The system should be updated and restarted at least once a month. There are two 
 
 If there were any issues with this process, try the next option...
 
-### Terminal (fallback)
+## Terminal (fallback)
 1. Log into desktop mode.
 2. Open the terminal application (called Konsole).
 3. Run the command `sudo apt update && sudo apt upgrade`. Enter password if asked and hit **Y** and **enter** at all prompts.
