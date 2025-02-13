@@ -13,6 +13,19 @@ Choose **Kiosk (Wayland)** for the kiosk mode. Choose **Plasma (Wayland)** for t
 
 Note: **Plasma (X11)** is another desktop mode using older software and likely will not provide a good touchscreen interface, only use if there are issues with **Plasma (Wayland)**.
 
+# Updating Display Application
+1. Log into desktop mode.
+2. Navigate to the GitHub repo in the browser. It should be on the bookmarks toolbar in Firefox.
+3. Navigate to the Releases section.
+4. Download the executable for the latest release. It will be the file that does not have a file extension.
+
+<img src="https://github.com/user-attachments/assets/a23ae684-901a-4f8c-9e45-ff2d13c9ac61" alt="The executable in the releases section on GitHub" width="450" height="600">
+
+5. Open the file manager and navigate to the **Downloads** folder. Copy the executable file you just downloaded (Tap file to select and use **Ctrl+C** on keyboard to copy. Don't execute the file if asked).
+6. Navigate to the **kioskapp** folder on the desktop. This is the folder where the executable used in the kiosk environment is located. 
+7. Paste the executable into the folder (**Ctrl+V**). Overwrite if prompted. Ensure that the executable is named exactly **"cob-taylor-games"**.
+8. Log out from desktop mode and log back into kiosk mode.
+
 # Updating System
 The system should be updated and restarted at least once a month. There are two ways to update the system:
 
