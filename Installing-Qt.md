@@ -5,9 +5,9 @@
 3. Check "I have read and agree to the terms and conditions of using Open Source Qt" and "I'm an individual and do not use Qt for any company".
 4. When the installer gets to the screen where it asks you for the installation folder, specify the folder where you want Qt to be installed (or accept the default which is usually your home folder), and then highlight "Custom Installation" and click next.
 5. On the "Select Components" screen, check "Archive" and then click "Filter".
-6. Drop down the "Qt" section and check the following boxes under the newest **stable** (non-beta) version of Qt 6. In this case it is 6.7.2.
+6. Find the section for the platform you are on (Linux, Mac, or Windows), and check the following boxes for whatever the newest stable (non-beta) version of Qt 6 is for you. In this example it is 6.8.2.
 
-![image](https://github.com/user-attachments/assets/6452ec8e-d431-4fcc-9fa4-06880e3ea19d)
+### Windows
 
 ![image](https://github.com/user-attachments/assets/41411150-5544-4a07-ad18-e9c9c887ed21)
 
