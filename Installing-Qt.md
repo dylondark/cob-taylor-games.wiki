@@ -9,6 +9,8 @@
 
 ![image](https://github.com/user-attachments/assets/6452ec8e-d431-4fcc-9fa4-06880e3ea19d)
 
+![image](https://github.com/user-attachments/assets/41411150-5544-4a07-ad18-e9c9c887ed21)
+
 7. Then find Qt 5.15.2 and check the following boxes under it
 
 ![image](https://github.com/user-attachments/assets/45b031f9-fa09-471c-9eac-573148c9dc59)
