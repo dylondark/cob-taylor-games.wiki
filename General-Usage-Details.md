@@ -24,7 +24,11 @@ Note: **Plasma (X11)** is another desktop mode using older software and likely w
 5. Open the file manager and navigate to the **Downloads** folder. Copy the executable file you just downloaded (Tap file to select and use **Ctrl+C** on keyboard to copy. Don't execute the file if asked).
 6. Navigate to the **kioskapp** folder on the desktop. This is the folder where the executable used in the kiosk environment is located. 
 7. Paste the executable into the folder (**Ctrl+V**). Overwrite if prompted. Ensure that the executable is named exactly **"cob-taylor-games"**.
-8. Log out from desktop mode and log back into kiosk mode.
+8. Make the application executable. You do this by running the command `chmod +x ./cob-taylor-games` in the **kioskapp** folder. An easy way to open a terminal in the folder is by hitting **F4** while in the file explorer. This will open up the Dolphin file manager's built-in terminal.
+9. Log out from desktop mode and log back into kiosk mode.
+
+## Important Note - How to deal with flashing black screen
+If you log into the kiosk mode and all you see is a flashing black terminal screen, this means that the application is not able to run. Usually this is caused by the application not being executable, the application not being able to find necessary libraries, or there being a bug in the application that causes it to crash immediately. If this is happening you can return to the login screen by spamming **Ctrl+C**.
 
 # Updating System
 The system should be updated and restarted at least once a month. There are two ways to update the system:
