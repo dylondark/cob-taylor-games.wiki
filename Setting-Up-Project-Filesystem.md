@@ -2,6 +2,6 @@ The project requires the correct directory structure in order for it to work. Th
 
 ![image](https://github.com/user-attachments/assets/b52b1148-0773-42f6-bede-58e384786970)
 
-**NOTES: **
+**NOTES:**
 * Make sure you repeat this process when switching branches, as the data in the folders can be branch-specific.
 * By default the project will look for the necessary folders in the same folder that the executable is in. You can use the **-p** command line argument to change the directory where the program looks for the files. 
