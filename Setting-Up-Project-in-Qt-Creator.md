@@ -33,3 +33,7 @@ _If Qt Creator did not ask you to set up Git after choosing **Git Clone**, you c
 3. Git uses a text editor to perform functions like editing commit messages. This screen may automatically select Vim, but it is not recommended due to being difficult to use. At this point, choose your preferred text editor. Nano, Notepad++ (if installed), or regular Notepad are solid choices.
 
 4. Continue with the installer, accepting defaults.
+
+### Linux
+
+Use your distribution's package manager to install Git. For example, Debian-based distros (including Ubuntu) would use the terminal command `sudo apt install git`.
