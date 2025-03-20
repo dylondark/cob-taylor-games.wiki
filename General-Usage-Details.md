@@ -25,7 +25,15 @@ Note: **Plasma (X11)** is another desktop mode using older software and likely w
 6. Navigate to the **kioskapp** folder on the desktop. This is the folder where the executable used in the kiosk environment is located. 
 7. Paste the executable into the folder (**Ctrl+V**). Overwrite if prompted. Ensure that the executable is named exactly **"cob-taylor-games"**.
 8. Make the application executable. You do this by running the command `chmod +x ./cob-taylor-games` in the **kioskapp** folder. An easy way to open a terminal in the folder is by hitting **F4** while in the file explorer. This will open up the Dolphin file manager's built-in terminal.
-9. Log out from desktop mode and log back into kiosk mode.
+9. The program files must be updated as well in most cases. To do this, navigate to the repo folder **cob-taylor-games** on the desktop.
+10. Use the terminal to switch to the required branch and pull.
+    - Use `git switch <branchname>` or (`git switch --create <branchname>` if the branch doesn't exist locally) to switch branches.
+    - Use `git reset --hard` if Git displays an error about uncommitted changes when trying to switch branches.
+    - Use `git pull` to pull.
+11. Copy the **gamefiles** and **menufiles** folders into the **kioskapp** folder. 
+    - **NOTE:** Do not copy the **leaderboard** folder as this could overwrite the leaderboard!!
+    - **profanitycheck** folder is also not necessary unless there have been explicit changes to the profanity checking system.
+12. Log out from desktop mode and log back into kiosk mode.
 
 ## Important Note - How to deal with flashing black screen
 If you log into the kiosk mode and all you see is a flashing black terminal screen, this means that the application is not able to run. Usually this is caused by the application not being executable, the application not being able to find necessary libraries, or there being a bug in the application that causes it to crash immediately. If this is happening you can return to the login screen by spamming **Ctrl+C**.
