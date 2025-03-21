@@ -40,6 +40,10 @@ _If Qt Creator did not ask you to set up Git after choosing **Git Clone**, you c
 
 Use your distribution's package manager to install Git. For example, Debian-based distros (including Ubuntu) would use the terminal command `sudo apt install git`.
 
+### Mac
+
+**-- Insert Mac instructions here --**
+
 ***
 
 4. Once you have installed and configured Git, you will be presented with the following screen. You must paste the URL of the project Git repository into the **Repository:** box. To get the URL, you can copy [this link](https://github.com/dylondark/cob-taylor-games.git) (right click->"Copy Link") or use the **<> Code** dropdown on the main page of the GitHub repository. Use the **Path:** box to select the path where you would like to save the project folder. **Make sure you remember this location!**
