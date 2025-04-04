@@ -62,3 +62,19 @@ Git requires authentication with your GitHub account to allow you to push code t
 Windows setup is simple. When you attempt to push, Windows will pop up a message asking you to sign in to GitHub. Once you sign in via the browser and return to Qt Creator, you should now be able to push.
 
 ## Linux/Mac
+
+1. Install `gh`, the GitHub command-line interface through your package manager. On Linux, this is your distro's package manager (`sudo apt install gh` for Debian and Ubuntu distros), on Mac this is Homebrew (`brew install gh`)
+
+2. Run the command `gh auth login`.
+
+3. It will ask you where you use GitHub. Choose `GitHub.com`.
+
+4. It will then ask you for your preferred protocol for Git operations. Choose `HTTPS`.
+
+5. Finally, it will ask you for how you would like to authenticate. Choose `Login with a web browser`.
+
+6. Copy the provided code and use it to log in to GitHub in your browser. 
+
+![image](https://github.com/user-attachments/assets/6faec6dd-9928-4f8a-b875-0a13f875c12e)
+
+After you complete this, Git should now be authenticated with GitHub and you should now be able to push to the repository.
