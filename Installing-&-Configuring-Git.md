@@ -18,7 +18,40 @@ Use your distribution's package manager to install Git. For example, Debian-base
 
 ## Mac
 
-**-- Insert Mac instructions here --**
+### Installing Homebrew
+In order to install git, you need to have Homebrew installed on your machine, below are the instructions for Homebrew installation followed by git.
+
+Open your terminal and type the following commands for Homebrew installation
+
+1. `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+
+Once you are done you'll see few commands which are generated in your terminal such as below:
+<img width="670" alt="image" src="https://github.com/user-attachments/assets/4057f712-ffbd-400f-840b-b6f6ed33b89d" />
+
+**Note: the below are just an EXAMPLES but not actual commands, check your terminal for exact commands, paste each of the command individually and run them**
+
+2. `echo >> /Users/neeleshkatukojwala/.zprofile`
+
+3. `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/neeleshkatukojwala/.zprofile`
+
+4. `eval "$(/opt/homebrew/bin/brew shellenv)"`
+
+Once you are done check Homebrew installation with the following command
+
+5. `brew` 
+
+It should show up something like this:
+
+<img width="374" alt="image" src="https://github.com/user-attachments/assets/bdd89570-5a67-439b-b2ef-d5a66db02a1f" />
+
+
+### Installation of git
+6. `brew install git`
+
+You should see this when you are done with git installation.
+
+<img width="469" alt="image" src="https://github.com/user-attachments/assets/ceefca6d-9d21-438f-8f10-8f2cce170579" />
+
 
 # Obtaining Push Access
 
