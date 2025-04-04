@@ -12,7 +12,7 @@ After the Qt setup has finished, you should now have Qt Creator installed. Qt Cr
 
 ***
 
-## Setting Up Git
+## Setting Up Git in Qt Creator
 
 _If Qt Creator did not ask you to set up Git after choosing **Git Clone**, you can skip this section._
 
@@ -24,27 +24,7 @@ _If Qt Creator did not ask you to set up Git after choosing **Git Clone**, you c
 
 ![image](https://github.com/user-attachments/assets/fb3247b1-c4d9-4119-8ac9-a81b3f3a95a3)
 
-3. Use the following instructions to install Git for your platform:
-
-### Windows
-
-1. Go to [this website](https://git-scm.com/downloads/win) and click "64-bit Git for Windows Setup". This will download the Git for Windows installer.
-
-2. Go through the installer, accepting defaults until you get to the **Choosing the default editor used by Git** screen.
-
-3. Git uses a text editor to perform functions like editing commit messages. This screen may automatically select Vim, but it is not recommended due to being difficult to use. At this point, choose your preferred text editor. Nano, Notepad++ (if installed), or regular Notepad are solid choices.
-
-4. Continue with the installer, accepting defaults.
-
-### Linux
-
-Use your distribution's package manager to install Git. For example, Debian-based distros (including Ubuntu) would use the terminal command `sudo apt install git`.
-
-### Mac
-
-**-- Insert Mac instructions here --**
-
-***
+3. [Use these instructions to install Git](https://github.com/dylondark/cob-taylor-games/wiki/Installing-&-Configuring-Git).
 
 4. Once you have installed and configured Git, you will be presented with the following screen. You must paste the URL of the project Git repository into the **Repository:** box. To get the URL, you can copy [this link](https://github.com/dylondark/cob-taylor-games.git) (right click->"Copy Link") or use the **<> Code** dropdown on the main page of the GitHub repository. Use the **Path:** box to select the path where you would like to save the project folder. **Make sure you remember this location!**
 
