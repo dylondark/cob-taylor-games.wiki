@@ -26,6 +26,6 @@ Git requires authentication with your GitHub account to allow you to push code t
 
 ## Windows
 
-## Linux
+Windows setup is simple. When you attempt to push, Windows will pop up a message asking you to sign in to GitHub. Once you sign in via the browser and return to Qt Creator, you should now be able to push.
 
-## Mac
+## Linux/Mac
