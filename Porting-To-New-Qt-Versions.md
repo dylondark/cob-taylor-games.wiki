@@ -2,6 +2,8 @@ This page explains the process of updating the project to target a newer Qt 6 ve
 
 # Updating Qt Version
 
+**IMPORTANT:** Before proceeding through this section, ensure that **you have no build errors** on your current branch. This is important so that later if the update causes any issues you know that they are only due to the update.
+
 To update the program you must first update the Qt installation on your machine. To do this, open the Qt Maintenance Tool **(Open Qt Creator->Tools->Qt Maintenance Tool->Start Maintenance Tool)**.
 
 ![image](https://github.com/user-attachments/assets/e9393844-6f13-4469-96b7-b9f24faa5845)
