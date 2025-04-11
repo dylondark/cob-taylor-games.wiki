@@ -1,6 +1,4 @@
-This project has a GitHub Actions workflow set up to automatically build and release a Linux executable the project under certain conditions. This page explains how to use and maintain it.
-
-# How To Use
+This project has a GitHub Actions workflow set up to automatically build and release a Linux executable the project under certain conditions. This page explains how to use it.
 
 The Actions workflow is set up to automatically build the project in the cloud and then create a release with the executable **whenever you create a git tag starting with `v`**. Examples of valid tag names include `v0.3`, `v1.0`, `vtest01`, `v.test2`, etc. Once the tag is pushed the workflow will begin running and you can check its progress in the [Actions tab](https://github.com/dylondark/cob-taylor-games/actions).
 
