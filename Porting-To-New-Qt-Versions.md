@@ -17,3 +17,17 @@ You will now be shown a list of the Qt versions available for install/removal. S
 **NOTE:** Optionally, you can also remove the older version(s) of Qt here.
 
 Then proceed through the installer.
+
+After the install has completed, restart Qt Creator and reopen the project. You now need to verify that Qt Creator is using the correct Qt version to build the project. To do this, open the **Projects** tab on the side pane. On the left hand side of this screen there should be a section called **Build & Run** with a list of Qt versions. Select the version you just installed (if it isn't already selected).
+
+![image](https://github.com/user-attachments/assets/a745c04e-72f1-4514-ab8a-f17b494f8ceb)
+
+Now click the computer monitor icon in the bottom left and once again click the Qt version that you just installed.
+
+![image](https://github.com/user-attachments/assets/7ebdbb83-fe23-4dd3-88cb-e0ca74c455d7)
+
+Now you can attempt to build the project. 
+
+# Fixing Errors
+
+Changes in the libraries between Qt versions may introduce breakages in the code. 
