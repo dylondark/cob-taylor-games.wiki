@@ -16,7 +16,7 @@
 ### Program Maintenance
 * Program Structure
 * [GitHub Actions Automatic Builds](https://github.com/dylondark/cob-taylor-games/wiki/GitHub-Actions-Automatic-Builds)
-* Porting to New Qt Versions
+* [Porting to New Qt Versions](https://github.com/dylondark/cob-taylor-games/wiki/Porting-To-New-Qt-Versions)
 ### Display Maintenance
 * [General Usage Details](https://github.com/dylondark/cob-taylor-games/wiki/General-Usage-Details)
-* Linux Environment Details
+* [Linux Environment Details](https://github.com/dylondark/cob-taylor-games/wiki/Linux-Environment-Details)
