@@ -14,7 +14,7 @@
 * [Git Standards](https://github.com/dylondark/cob-taylor-games/wiki/Git-Standards)
 * [QMake Standards](https://github.com/dylondark/cob-taylor-games/wiki/QMake-Standards)
 ### Program Maintenance
-* Program Structure
+* [Program Structure](https://github.com/dylondark/cob-taylor-games/wiki/Program-Structure)
 * [GitHub Actions Automatic Builds](https://github.com/dylondark/cob-taylor-games/wiki/GitHub-Actions-Automatic-Builds)
 * [Porting to New Qt Versions](https://github.com/dylondark/cob-taylor-games/wiki/Porting-To-New-Qt-Versions)
 ### Display Maintenance
