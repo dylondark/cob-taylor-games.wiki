@@ -4,7 +4,7 @@ The Actions workflow is set up to automatically build the project in the cloud a
 
 **NOTE:** This will only work for branches that have the workflow file in them (`.github/workflows/autobuild-linux.yml`).
 
-## How To Create And Push A Tag
+# How To Create And Push A Tag
 
 1. Open a terminal inside of the project repository. You can use the `Terminal` tab at the bottom of the screen in Qt Creator to automatically do this.
 
@@ -18,7 +18,7 @@ The Actions workflow is set up to automatically build the project in the cloud a
 
 Now you are done! As mentioned previously you should now see an action starting in the Actions tab, and a release will be posted in the [Releases tab](https://github.com/dylondark/cob-taylor-games/releases) after the action has completed.
 
-## How To Delete A Tag And Release
+# How To Delete A Tag And Release
 
 Sometimes you may want to delete a tag and release, like for example in the case of making a test tag to test the automatic build system.
 
