@@ -4,12 +4,12 @@ This section explains the different components of the code, what they are and ho
 
 **Files**:
 - main.cpp
-    - **Class**: N/A
+    - **Class/Namespace**: N/A
     - **Purpose**: To provide the starting point of the program. Sets up the environment for the program and then opens the main window.
     - **Uses**: 
         - mainwindow.h/.cpp - For creating the main window with the menu
 - mainwindow.h/.cpp
-    - **Class**: MainWindow
+    - **Class/Namespace**: MainWindow
     - **Purpose**: The main class of the program, provides the "glue" that holds the program together. It contains the code for displaying the menu and leaderboard. Serves as the launching point for all the games. 
     - **Uses**:
         - leaderboardhandler.h/.cpp - For managing the leaderboard scores
@@ -20,19 +20,19 @@ This section explains the different components of the code, what they are and ho
         - bgwidget.h/.cpp - For the scrolling background on the menu
         - debuglabel.h/.cpp - For the secret debug label
 - leaderboardhandler.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - debuglabel.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - clickdetector.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - bgwidget.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 
@@ -40,27 +40,27 @@ This section explains the different components of the code, what they are and ho
 
 **Files**:
 - triviacontroller.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - guessthelogocontroller.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - tetrooscontroller.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - pongcontroller.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - mazecontroller.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - feedbackcontroller.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 
@@ -68,35 +68,35 @@ This section explains the different components of the code, what they are and ho
 
 **Files**:
 - utilities.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - rapidcsv.h
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - profanitychecker.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - cliparser.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - threadworker.h
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - flippedarray.h
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - leaderboardtools.h
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 - imgqueue.h/.cpp
-    - **Class**:
+    - **Class/Namespace**:
     - **Purpose**:
     - **Uses**:
 
