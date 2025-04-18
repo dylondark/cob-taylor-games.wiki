@@ -17,3 +17,17 @@ The Actions workflow is set up to automatically build the project in the cloud a
 4. Push the tag with `git push origin <name>`, <name> being the name of your tag.
 
 Now you are done! As mentioned previously you should now see an action starting in the Actions tab, and a release will be posted in the [Releases tab](https://github.com/dylondark/cob-taylor-games/releases) after the action has completed.
+
+## How To Delete A Tag And Release
+
+Sometimes you may want to delete a tag and release, like for example in the case of making a test tag to test the automatic build system.
+
+To do this, follow these steps:
+
+1. Go to the [Releases page](https://github.com/dylondark/cob-taylor-games/releases) on the GitHub repository. Find the release that you want (if it exists), and click the trash can delete icon.
+
+2. Head to the [Tags page](https://github.com/dylondark/cob-taylor-games/tags). Find the tag that you want to delete, click the **...** button and then click **Delete tag**.
+
+![image](https://github.com/user-attachments/assets/e5aa2fe0-8811-4257-8175-6a6b5e2d5824)
+
+3. Finally, open a terminal in your project folder on your local machine, ensure you are on the branch where the tag exists, and run `git tag -d <name>`.
