@@ -1,6 +1,8 @@
 This page explains the process of updating the project to target a newer Qt 6 version (such as Qt 6.8 to 6.9). This may be desirable sometimes to obtain new features for example. Updating to a new major version of Qt (such as Qt 6 to 7) will likely involve a LOT more work and will probably not be necessary over the lifetime of the project, so that will not be described here.
 
-# Updating Qt Version
+Also, if you are going to go through the process of updating Qt for the project, **make sure you follow ALL of the steps laid out in this page, IN ORDER**.
+
+# (1) Updating Your Qt Development Environment
 
 **IMPORTANT:** Before proceeding through this section, ensure that **you have no build errors** on your current branch. This is important so that later if the update causes any issues you know that they are only due to the update.
 
@@ -30,6 +32,30 @@ Now click the computer monitor icon in the bottom left and once again click the 
 
 Now you can attempt to build the project. 
 
-# Fixing Errors
+# (2) Fixing Errors
 
-Changes in the libraries between Qt versions may introduce breakages in the code. 
+Changes in the libraries between Qt versions may introduce breakages in the code. For instance, updating to Qt 6.9 caused these errors due to a change in how the constructor works for `QString`:
+
+![image](https://github.com/user-attachments/assets/997631c9-ec25-46af-8e6b-f8dfbdcaa966)
+
+This was fixed by explicitly casting the PieceTypes to a char.
+
+![image](https://github.com/user-attachments/assets/e40c5c86-3074-437a-b66c-17c291793889)
+
+When fixing errors caused by updates, **make sure you do this for all branches!**
+
+# (3) Updating Qt for the Kiosk
+
+The final step is the update the Qt version on the Kiosk and in the release builds. 
+
+Updating Qt on the kiosk follows the same process as described in **(1) Updating Your Qt Development Environment** (you must use Desktop mode on the kiosk, see [General Usage Details](https://github.com/dylondark/cob-taylor-games/wiki/General-Usage-Details)). 
+
+You must also change the Qt version that the automatic build system uses when building the project (for more information on the automatic build system see [GitHub Actions Automatic Builds](https://github.com/dylondark/cob-taylor-games/wiki/GitHub-Actions-Automatic-Builds)). To do this, first ensure you are on the master branch and open up the workflow file at `/.github/workflows/autobuild-linux.yml` (also you can click [here](https://github.com/dylondark/cob-taylor-games/blob/master/.github/workflows/autobuild-linux.yml)). 
+
+![image](https://github.com/user-attachments/assets/f7ead76a-4c7b-4996-a38e-71c4470b8bf4)
+
+Then, edit the `version:` entry in the **Set up Qt environment** section so that it reflects the new version and commit the changes.
+
+![image](https://github.com/user-attachments/assets/252aa938-c3d6-4ddd-9847-03e7b475d738)
+
+Finally, run a test build to make sure nothing is messed up with the automatic builds. You can do this by creating a test tag to trigger the build (and deleting it afterward, clean up after yourself!). To do this, once again see [GitHub Actions Automatic Builds](https://github.com/dylondark/cob-taylor-games/wiki/GitHub-Actions-Automatic-Builds). Ensure that the build was successful by checking the [Actions tab](https://github.com/dylondark/cob-taylor-games/actions).
