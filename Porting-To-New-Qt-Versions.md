@@ -44,13 +44,9 @@ This was fixed by explicitly casting the PieceTypes to a char.
 
 When fixing errors caused by updates, **make sure you do this for all branches!**
 
-# (3) Updating Qt for the Kiosk
+# (3) Finalizing the Update
 
-The final step is the update the Qt version on the Kiosk and in the release builds. 
-
-Updating Qt on the kiosk follows the same process as described in **(1) Updating Your Qt Development Environment** (you must use Desktop mode on the kiosk, see [General Usage Details](https://github.com/dylondark/cob-taylor-games/wiki/General-Usage-Details)). 
-
-You must also change the Qt version that the automatic build system uses when building the project (for more information on the automatic build system see [GitHub Actions Automatic Builds](https://github.com/dylondark/cob-taylor-games/wiki/GitHub-Actions-Automatic-Builds)). To do this, first ensure you are on the master branch and open up the workflow file at `/.github/workflows/autobuild-linux.yml` (also you can click [here](https://github.com/dylondark/cob-taylor-games/blob/master/.github/workflows/autobuild-linux.yml)). 
+You must now change the Qt version that the automatic build system uses when building the project (for more information on the automatic build system see [GitHub Actions Automatic Builds](https://github.com/dylondark/cob-taylor-games/wiki/GitHub-Actions-Automatic-Builds)). To do this, first ensure you are on the master branch and open up the workflow file at `/.github/workflows/autobuild-linux.yml` (also you can click [here](https://github.com/dylondark/cob-taylor-games/blob/master/.github/workflows/autobuild-linux.yml)). 
 
 ![image](https://github.com/user-attachments/assets/f7ead76a-4c7b-4996-a38e-71c4470b8bf4)
 
@@ -58,8 +54,16 @@ Then, edit the `version:` entry in the **Set up Qt environment** section so that
 
 ![image](https://github.com/user-attachments/assets/252aa938-c3d6-4ddd-9847-03e7b475d738)
 
-Next, run a test build to make sure nothing is messed up with the automatic builds. You can do this by creating a test tag to trigger the build (and deleting it afterward, clean up after yourself!). To do this, once again see [GitHub Actions Automatic Builds](https://github.com/dylondark/cob-taylor-games/wiki/GitHub-Actions-Automatic-Builds). Ensure that the build was successful by checking the [Actions tab](https://github.com/dylondark/cob-taylor-games/actions).
+Next, create a new release with the updated Qt version. To do this, once again see [GitHub Actions Automatic Builds](https://github.com/dylondark/cob-taylor-games/wiki/GitHub-Actions-Automatic-Builds). Ensure that the build was successful by checking the [Actions tab](https://github.com/dylondark/cob-taylor-games/actions).
 
-If everything so far has been successful, you are pretty much done! There is only one thing left to do: **update the README.md file on the master branch to reflect the new Qt version.**
+Finally, update the README.md file on the master branch to reflect the new Qt version.
 
 ![image](https://github.com/user-attachments/assets/de948e9c-d84d-4e44-89bc-3663b598305e)
+
+# (4) Updating Qt On the Kiosk Machine
+
+*Doing this step immediately after the update is optional, but if you don't do it immediately after updating the target version you will need to do it next time there is a "real" feature update for the display.*
+
+Updating Qt on the kiosk follows the same process as described in **(1) Updating Your Qt Development Environment** (you must use Desktop mode on the kiosk, see [General Usage Details](https://github.com/dylondark/cob-taylor-games/wiki/General-Usage-Details)). 
+
+After this, update the program on the kiosk using the instructions in [General Usage Details](https://github.com/dylondark/cob-taylor-games/wiki/General-Usage-Details).
