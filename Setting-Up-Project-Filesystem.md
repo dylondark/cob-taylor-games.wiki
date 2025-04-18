@@ -17,4 +17,4 @@ The game may also launch but not display certain images and assets.
 # Notes
 
 * Make sure you repeat this process when switching branches, as the data in the folders can be branch-specific.
-* By default the project will look for the necessary folders in the same folder that the executable is in. You can use the **-p** command line argument to change the directory where the program looks for the files. 
+* By default the project will look for the necessary folders in the same folder that the executable is in. You can use the **-p** command line argument to change the directory where the program looks for the files (see [Command Line Arguments](https://github.com/dylondark/cob-taylor-games/wiki/Command-Line-Arguments)).
