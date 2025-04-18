@@ -58,4 +58,8 @@ Then, edit the `version:` entry in the **Set up Qt environment** section so that
 
 ![image](https://github.com/user-attachments/assets/252aa938-c3d6-4ddd-9847-03e7b475d738)
 
-Finally, run a test build to make sure nothing is messed up with the automatic builds. You can do this by creating a test tag to trigger the build (and deleting it afterward, clean up after yourself!). To do this, once again see [GitHub Actions Automatic Builds](https://github.com/dylondark/cob-taylor-games/wiki/GitHub-Actions-Automatic-Builds). Ensure that the build was successful by checking the [Actions tab](https://github.com/dylondark/cob-taylor-games/actions).
+Next, run a test build to make sure nothing is messed up with the automatic builds. You can do this by creating a test tag to trigger the build (and deleting it afterward, clean up after yourself!). To do this, once again see [GitHub Actions Automatic Builds](https://github.com/dylondark/cob-taylor-games/wiki/GitHub-Actions-Automatic-Builds). Ensure that the build was successful by checking the [Actions tab](https://github.com/dylondark/cob-taylor-games/actions).
+
+If everything so far has been successful, you are pretty much done! There is only one thing left to do: **update the README.md file on the master branch to reflect the new Qt version.**
+
+![image](https://github.com/user-attachments/assets/de948e9c-d84d-4e44-89bc-3663b598305e)
