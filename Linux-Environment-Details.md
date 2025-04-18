@@ -8,4 +8,8 @@ The machine is running **Debian Linux 12 "Bookworm"** with (only) the **KDE Plas
 
 Qt must be installed through the online installer. See [Installing Qt](https://github.com/dylondark/cob-taylor-games/wiki/Installing-Qt).
 
-# Kiosk Mode
+# Kioskapp Folder
+
+Files for the game are stored in the **kioskapp** folder on the **Desktop** (full path `/home/cobkiosk/Desktop/kioskapp`). This folder is where the kiosk mode expects to find the executable, script to run the executable, and the files for the game. For more information see [General Usage Details](https://github.com/dylondark/cob-taylor-games/wiki/General-Usage-Details).
+
+# Kiosk Environment
