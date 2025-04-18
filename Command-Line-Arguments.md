@@ -26,6 +26,8 @@ Specify a custom path for where the application should look for its files. Overr
 
 **Example**: `-p "/home/dylon/Documents/work stuff/taylor project/build-cob-taylor-games-Desktop-Debug"`
 
+**NOTE**: It is not recommended to use this to point the program to your project folder. It may seem convenient to do this rather than maintaining a copy because the project folder already contains all of the necessary game files for whatever branch you're on, but if the program makes any changes to the files then they will be reflected in your git repository (and may accidentally be committed). The files in the project repository are intended to be the reference base files and should not be changed by the program.
+
 ## Pop Out Game Windows (-w)
 
 Show the games in their own separate windows instead of overlaying them on top of the main menu in the main window. This usually provides better performance for the games at the cost of sometimes being more inconvenient to work with (which is why the kiosk machine uses it but it is not the default). 
