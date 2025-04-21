@@ -40,9 +40,11 @@ This section explains the different components of the code, what they are and ho
 
 **Files**:
 - triviacontroller.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
-    - **Uses**:
+    - **Class/Namespace**: Part of the trivia game.
+    - **Purpose**: The .h file is a class which loads the trivia question data from the filesystem. The CPP file loads those questions into a question struct, which is then stored in questionVec. This displays them in a UI to the user.
+    - **Uses**: 
+        -rapidcsv.h - Used for getting the questions from the question bank file.
+        -utilities.h - General file used for error messages, can be used across any game.
 - guessthelogocontroller.h/.cpp
     - **Class/Namespace**:
     - **Purpose**:
