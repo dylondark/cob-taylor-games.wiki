@@ -46,9 +46,10 @@ This section explains the different components of the code, what they are and ho
         -rapidcsv.h - Used for getting the questions from the question bank file.
         -utilities.h - General file used for error messages, can be used across any game.
 - guessthelogocontroller.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
+    - **Class/Namespace**: Part of the Guess the Logo Game.
+    - **Purpose**: This .h file is a class which receives a random logo trivia question from the database. The CPP file then loads those questions into the question struct, along with the corresponding image.
     - **Uses**:
+
 - tetrooscontroller.h/.cpp
     - **Class/Namespace**:
     - **Purpose**:
@@ -117,8 +118,12 @@ This section explains the different components of the code, what they are and ho
     - **Uses**:
         - gameBase.qml - Uses both "questionscorrect" and "maxquestions" from gamebase.
 - GuessTheLogoGame.qml
-    - **Purpose**:
-    - **Uses**:
+    - **Purpose**:  This qml file contains all of the code for the game "Guess The Logo", a trivia game based on Akron logos.
+    - **Uses**: 
+        - guessthelogocontroller - Randomizes questions and retrieves the proper corresponding answers + images.
+        - MenuBase.qml - For allowing the user to input their username.
+        - HomeBarBase.qml - For the home bar
+        - GameOverBase.qml - For the Game Over screen
 - HomeBarBase.qml
     - **Purpose**: The **black bar at the bottom of the screen.** Displays the Username as well as an option for the user to return to the homescreen. Typically, it displays points as well.
     - **Uses**:
