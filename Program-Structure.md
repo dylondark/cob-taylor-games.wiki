@@ -113,8 +113,9 @@ This section explains the different components of the code, what they are and ho
     - **Purpose**:
     - **Uses**:
 - GameOverBase.qml
-    - **Purpose**:
+    - **Purpose**: GameOverBase provides the "Game Over" screen for every game. It also displays the user's score and uploads it to the local leader-board.
     - **Uses**:
+        -gameBase.qml - Uses both "questionscorrect" and "maxquestions" from gamebase.
 - GuessTheLogoGame.qml
     - **Purpose**:
     - **Uses**:
