@@ -124,7 +124,7 @@ This section explains the different components of the code, what they are and ho
 - HopperGame.qml
     - **Purpose**: Contains all of the code, files, and resources for the game codenamed "Zippy Hopper", officially known as "Zippy's Class Run".
      - **Uses**:
-        - MenuBase.qml - For the user input for their username 
+        - MenuBase.qml - For allowing the user to input their username 
         - HomeBarBase.qml - For the home bar
         - GameOverBase.qml - For the Game Over screen
 - MenuBase.qml
