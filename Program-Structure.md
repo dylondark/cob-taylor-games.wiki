@@ -119,8 +119,9 @@ This section explains the different components of the code, what they are and ho
     - **Purpose**:
     - **Uses**:
 - HomeBarBase.qml
-    - **Purpose**:
+    - **Purpose**: The **black bar at the bottom of the screen.** Displays the Username as well as an option for the user to return to the homescreen. Typically, it displays points as well.
     - **Uses**:
+        - N/A
 - HopperGame.qml
     - **Purpose**: Contains all of the code, files, and resources for the game codenamed "Zippy Hopper", officially known as "Zippy's Class Run".
      - **Uses**:
