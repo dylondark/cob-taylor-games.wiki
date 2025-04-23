@@ -111,8 +111,9 @@ This section explains the different components of the code, what they are and ho
         - HomeBarBase.qml - For the home bar
         - GameOverBase.qml - For the game over screen
 - Feedback.qml
-    - **Purpose**:
+    - **Purpose**: Currently not in use, used for the player to give feedback for the developers on what they think about the game.
     - **Uses**:
+        - feedbackcontroller.h/.cpp - Used to receive the input text from the user and save it as feedback.
 - GameOverBase.qml
     - **Purpose**: GameOverBase provides the "Game Over" screen for every game. It also displays the user's score and uploads it to the local leader-board.
     - **Uses**:
