@@ -150,9 +150,14 @@ This section explains the different components of the code, what they are and ho
 - TetroosGame.qml
     - **Purpose**:
     - **Uses**:
+        - TetroosPieceView.qml - Uses TetroosPieceView.qml for displaying the pieces ingame.
+        - MenuBase.qml - For allowing the user to input their username 
+        - HomeBarBase.qml - For the home bar
+        - GameOverBase.qml - For the Game Over screen
 - TetroosPieceView.qml
-    - **Purpose**:
+    - **Purpose**: Used to show the current and "next" piece for the Game "Tetroos". 
     - **Uses**:
+        - TetroosGame.qml - is USED in TetroosGame.qml. 
 - TriviaGame.qml
     - **Purpose**: Contains all of the code and necessary files for the Trivia Game.
     - **Uses**:
