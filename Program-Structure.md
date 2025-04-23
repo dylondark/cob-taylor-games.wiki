@@ -154,5 +154,9 @@ This section explains the different components of the code, what they are and ho
     - **Purpose**:
     - **Uses**:
 - TriviaGame.qml
-    - **Purpose**:
+    - **Purpose**: Contains all of the code and necessary files for the Trivia Game.
     - **Uses**:
+        - TriviaController - 
+        - MenuBase.qml - For allowing the user to input their username 
+        - HomeBarBase.qml - For the home bar at the bottom of the screen
+        - GameOverBase.qml - For the Game Over screen
