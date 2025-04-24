@@ -53,9 +53,10 @@ This section explains the different components of the code, what they are and ho
     - **Uses**:
 
 - tetrooscontroller.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
-    - **Uses**:
+    - **Class/Namespace**: Part of the Tetroos game.
+    - **Purpose**: This class is the controller class for the Tetroos game. It is instantiated as an object in the QML file for the game and used in the QML. This class contains all of the logic for the Tetroos game. The QML file calls this class's input methods and functions when buttons are pressed in the game, and this class sends signals to the QML file to update its view of the game state.
+    - **Uses**: "threadworker.h" "tetroosdata.h" <QQuickPaintedItem> <QThread> <array> <QImage> <QTimer> <QQmlEngine> <QObject> in the h file,
+Then in the CPP File it includes <algorithm> <QPainter> <QBuffer> "tetrooscontroller.h" "cliparser.h"
 - pongcontroller.h/.cpp
     - **Class/Namespace**:
     - **Purpose**:
