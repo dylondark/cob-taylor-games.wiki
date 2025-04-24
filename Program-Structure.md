@@ -62,9 +62,9 @@ Then in the CPP File it includes <algorithm> <QPainter> <QBuffer> "tetrooscontro
     - **Purpose**: To define the logic on which the game and AI runs, and to define the functions which are used in the QML file, also to store data such as scores and timers. The file which handles the logic for how the game is played (through AI, controlling the paddles via keyboard input, etc.)
     - **Uses**: The CPP file uses "cliparser.h" <QPainter> <QKeyEvent> <QRandomGenerator> and the Hpp file uses "threadworker.h" <QObject> <QQmlEngine> <QQuickPaintedItem> <QImage> <QTimer> <QThread>
 - mazecontroller.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
-    - **Uses**:
+    - **Class/Namespace**: Part of the maze game.
+    - **Purpose**: The purpose of the maze controller is to initialize the maze and all the cells in it. It also takes input from the keyboard to move the character, it updates / calculates the game state, and generally handles all game logic required to run the maze game.
+    - **Uses**: The .h file uses <QObject> <QQuickPaintedItem> "flippedarray.h" "threadworker.h" <QThread> <QTimer> and the .cpp file uses "qpainter.h" <QPainter>
 - feedbackcontroller.h/.cpp
     - **Class/Namespace**:
     - **Purpose**:
