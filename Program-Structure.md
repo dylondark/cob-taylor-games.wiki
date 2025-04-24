@@ -150,8 +150,9 @@ This section explains the different components of the code, what they are and ho
     - **Uses**:
          - N/A
 - TetroosBackgroundPiece.qml
-    - **Purpose**:
+    - **Purpose**: Contains all of the code used for the falling Tetris pieces on the Tetroos Game Over screen.
     - **Uses**:
+         - N/A
         
 - TetroosGame.qml
     - **Purpose**: Contains all of the code and necessary files for the Tetris game "Tetroos".
