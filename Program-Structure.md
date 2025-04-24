@@ -73,9 +73,9 @@ This section explains the different components of the code, what they are and ho
 
 **Files**:
 - utilities.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
-    - **Uses**:
+    - **Class/Namespace**: Utilities
+    - **Purpose**: General utilities files which house functions that can be used in any game. Arrays like errorMessages, game array which has a game number for each game, and throwError which gives the errorMessages out.
+    - **Uses**:  QUrl, QMessageBox
 - rapidcsv.h
     - **Class/Namespace**:
     - **Purpose**:
