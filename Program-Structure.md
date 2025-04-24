@@ -142,6 +142,9 @@ This section explains the different components of the code, what they are and ho
 - PongGame.qml
     - **Purpose**: Contains all of the code and necessary files for the game "Pong".
     - **Uses**:
+        - MenuBase.qml - For allowing the user to input their username 
+        - HomeBarBase.qml - For the home bar
+        - GameOverBase.qml - For the Game Over screen
 - PreviewBase.qml
     - **Purpose**: Contains the code for the game previews on the main menu.
     - **Uses**:
@@ -149,6 +152,7 @@ This section explains the different components of the code, what they are and ho
 - TetroosBackgroundPiece.qml
     - **Purpose**:
     - **Uses**:
+        
 - TetroosGame.qml
     - **Purpose**: Contains all of the code and necessary files for the Tetris game "Tetroos".
     - **Uses**:
