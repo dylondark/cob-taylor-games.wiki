@@ -136,7 +136,7 @@ This section explains the different components of the code, what they are and ho
         - HomeBarBase.qml - For the home bar
         - GameOverBase.qml - For the Game Over screen
 - MenuBase.qml
-    - **Purpose**: Contains the code for the main menu and all of its components, including Username Input, Profanity Checker (prevents users from putting in banned words as their username, the animated background, and the 
+    - **Purpose**: Contains the code for the main menu and all of its components, including Username Input, Profanity Checker (prevents users from putting in banned words as their username) and code for the animated background.
     - **Uses**:
         - profanitychecker.cpp - For filtering out blacklisted words when the user inputs their username
 - PongGame.qml
