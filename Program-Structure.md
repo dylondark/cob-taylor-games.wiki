@@ -20,9 +20,11 @@ This section explains the different components of the code, what they are and ho
         - bgwidget.h/.cpp - For the scrolling background on the menu
         - debuglabel.h/.cpp - For the secret debug label
 - leaderboardhandler.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
+    - **Class/Namespace**: LeaderboardHandler
+    - **Purpose**: This class handles adding the user's score and username to the leaderboard shown on the main screen.
     - **Uses**:
+       - mainwindow.h/.cpp - Is used by main window to display the leaderboard
+       - utilities.h/.cpp - Uses Utilities::game to allow leaderboard handler to organize the scores per game as well as update the corresponding game score on the leaderboard.
 - debuglabel.h/.cpp
     - **Class/Namespace**:
     - **Purpose**:
