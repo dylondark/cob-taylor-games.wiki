@@ -140,16 +140,17 @@ This section explains the different components of the code, what they are and ho
     - **Uses**:
         - profanitychecker.cpp - For filtering out blacklisted words when the user inputs their username
 - PongGame.qml
-    - **Purpose**:
+    - **Purpose**: Contains all of the code and necessary files for the game "Pong".
     - **Uses**:
 - PreviewBase.qml
-    - **Purpose**:
+    - **Purpose**: Contains the code for the game previews on the main menu.
     - **Uses**:
+         - N/A
 - TetroosBackgroundPiece.qml
     - **Purpose**:
     - **Uses**:
 - TetroosGame.qml
-    - **Purpose**:
+    - **Purpose**: Contains all of the code and necessary files for the Tetris game "Tetroos".
     - **Uses**:
         - TetroosPieceView.qml - Uses TetroosPieceView.qml for displaying the pieces ingame.
         - MenuBase.qml - For allowing the user to input their username 
