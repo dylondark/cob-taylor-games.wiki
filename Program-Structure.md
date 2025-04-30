@@ -89,9 +89,12 @@ Then in the CPP File it includes <algorithm> <QPainter> <QBuffer> "tetrooscontro
     - **Uses**:
       -mainwindow.cpp - Used as a controller when the user attempts to input their username.
 - cliparser.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
+    - **Class/Namespace**: Utilities
+    - **Purpose**: Handles CMD arguments that are passed to a Qt application. It is largely used to detect the presence of the -w flag, which would launch the game in a pop-out window or not. This prevents the game from launching in the incorrect display options, ensuring the game looks (and runs) properly. It also uses -p to check for specific directory paths.
     - **Uses**:
+     -bgwidget.cpp - Used to get a specific directory path
+     -mainwindow.cpp - Used to get a specific directory path and launch in the proper windowed mode
+     -tetrooscontroller.cpp - Used to get a specific directory path and launch in the proper windowed mode
 - threadworker.h
     - **Class/Namespace**:
     - **Purpose**:
