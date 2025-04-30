@@ -81,12 +81,13 @@ Then in the CPP File it includes <algorithm> <QPainter> <QBuffer> "tetrooscontro
     - **Class/Namespace**: Utilities
     - **Purpose**: Rapidcsv is a C++ parser library that is used for many things, including reading and writing data. In our program, it is used to retrieve questions for our trivia based games.
     - **Uses**:
-       - guessthelogocontroller.cpp - Retrieves a random question from rapidcvs::Document file; to display on screen
-       - triviacontroller.cpp - Retrieves a random question from rapidcvs::Document file; to display on screen
+       - guessthelogocontroller.cpp - Retrieves a random question from rapidcsv::Document file; to display on screen
+       - triviacontroller.cpp - Retrieves a random question from rapidcsv::Document file; to display on screen
 - profanitychecker.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
+    - **Class/Namespace**: Utilities
+    - **Purpose**: Profanity checker is used to detect if any blacklisted words are present in the user's username. If there are, it denies them from entering the name, and thus, putting it on the leaderboard.
     - **Uses**:
+      -mainwindow.cpp - Used as a controller when the user attempts to input their username.
 - cliparser.h/.cpp
     - **Class/Namespace**:
     - **Purpose**:
