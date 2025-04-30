@@ -78,9 +78,11 @@ Then in the CPP File it includes <algorithm> <QPainter> <QBuffer> "tetrooscontro
     - **Purpose**: General utilities files which house functions that can be used in any game. Arrays like errorMessages, game array which has a game number for each game, and throwError which gives the errorMessages out.
     - **Uses**:  QUrl, QMessageBox
 - rapidcsv.h
-    - **Class/Namespace**:
-    - **Purpose**:
+    - **Class/Namespace**: Utilities
+    - **Purpose**: Rapidcsv is a C++ parser library that is used for many things, including reading and writing data. In our program, it is used to retrieve questions for our trivia based games.
     - **Uses**:
+       - guessthelogocontroller.cpp - Retrieves a random question from rapidcvs::Document file; to display on screen
+       - triviacontroller.cpp - Retrieves a random question from rapidcvs::Document file; to display on screen
 - profanitychecker.h/.cpp
     - **Class/Namespace**:
     - **Purpose**:
