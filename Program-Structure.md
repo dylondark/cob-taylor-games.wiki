@@ -103,7 +103,7 @@ Then in the CPP File it includes <algorithm> <QPainter> <QBuffer> "tetrooscontro
 - flippedarray.h
     - **Class/Namespace**: FlippedArray
     - **Purpose**:  This is a class that subclasses std::array but flips the access operator so that it always returns the opposite element specified. For instance, in a hypothetical array of 10 elements, trying to access the element at position 0 will return the element at position 9. This is useful for changing the origin point of 2D arrays from the top left to the bottom left by using a FlippedArray for the Y array.
-    - **Uses**: This includes algorithm, array, stdexcept.
+    - **Uses**: This includes `algorithm`, `array`, `stdexcept`
 - leaderboardtools.h
     - **Class/Namespace**:
     - **Purpose**:
