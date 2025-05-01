@@ -109,9 +109,9 @@ Then in the CPP File it includes <algorithm> <QPainter> <QBuffer> "tetrooscontro
     - **Purpose**:
     - **Uses**:
 - imgqueue.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
-    - **Uses**:
+    - **Class/Namespace**: imqQueue class
+    - **Purpose**:     This class provides the data structure used for the images in the background animation. At its base it is a linked list, but it is set up sort of as a queue. It is constructed with a vector of QPixmaps (IMGLIST) as the images for use in the queue (can be any size). It then populates the list with random images from the IMGLIST vector. The list can be looped through with next() and specific elements can be accessed with brackets []. Calling shift() takes an image off the front of the queue and inserts a random new one at the end. In the background animation, the contents of the queue are visible in each diagonal "line" of images down the screen, and shift() is called when the last image goes offscreen. This is done seamlessly so that it appears that there is an infinite "line" of random images.
+    - **Uses**: This includes  `QPixmap` `vector`
 
 # QML
 - MazeGame.qml
