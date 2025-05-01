@@ -67,9 +67,9 @@ Then in the CPP File it includes <algorithm> <QPainter> <QBuffer> "tetrooscontro
     - **Purpose**: The purpose of the maze controller is to initialize the maze and all the cells in it. It also takes input from the keyboard to move the character, it updates / calculates the game state, and generally handles all game logic required to run the maze game.
     - **Uses**: The .h file uses <QObject> <QQuickPaintedItem> "flippedarray.h" "threadworker.h" <QThread> <QTimer> and the .cpp file uses "qpainter.h" <QPainter>
 - feedbackcontroller.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
-    - **Uses**:
+    - **Class/Namespace**: Feedback Controller
+    - **Purpose**: This is for the end of the games when a user would leave feedback this puts it into a text file. This is a vestigial class, as it is not used anymore.
+    - **Uses**: <QObject> <QtQml/qmlregistration.h> <QVariantList> <string>
 
 # Utilities
 
