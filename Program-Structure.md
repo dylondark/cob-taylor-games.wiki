@@ -105,9 +105,11 @@ Then in the CPP File it includes <algorithm> <QPainter> <QBuffer> "tetrooscontro
     - **Purpose**:  This is a class that subclasses std::array but flips the access operator so that it always returns the opposite element specified. For instance, in a hypothetical array of 10 elements, trying to access the element at position 0 will return the element at position 9. This is useful for changing the origin point of 2D arrays from the top left to the bottom left by using a FlippedArray for the Y array.
     - **Uses**: This includes `algorithm`, `array`, `stdexcept`
 - leaderboardtools.h
-    - **Class/Namespace**:
-    - **Purpose**:
+    - **Class/Namespace**: LeaderboardTools
+    - **Purpose**: Provides the tools and code for the leaderboard, including generating random strings of characters, generating and manipulating leaderboard data, generating leaderboard entries, and generating scores for all the games.
     - **Uses**:
+        - leaderboardhandler.h
+        - utilities.h
 - imgqueue.h/.cpp
     - **Class/Namespace**: imqQueue class
     - **Purpose**:     This class provides the data structure used for the images in the background animation. At its base it is a linked list, but it is set up sort of as a queue. It is constructed with a vector of QPixmaps (IMGLIST) as the images for use in the queue (can be any size). It then populates the list with random images from the IMGLIST vector. The list can be looped through with next() and specific elements can be accessed with brackets []. Calling shift() takes an image off the front of the queue and inserts a random new one at the end. In the background animation, the contents of the queue are visible in each diagonal "line" of images down the screen, and shift() is called when the last image goes offscreen. This is done seamlessly so that it appears that there is an infinite "line" of random images.
