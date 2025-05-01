@@ -26,17 +26,18 @@ This section explains the different components of the code, what they are and ho
        - mainwindow.h/.cpp - Is used by main window to display the leaderboard
        - utilities.h/.cpp - Uses Utilities::game to allow leaderboard handler to organize the scores per game as well as update the corresponding game score on the leaderboard.
 - debuglabel.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
-    - **Uses**:
+    - **Class/Namespace**: DebugLabel class
+    - **Purpose**: Custom implementation of a QLabel, meant to be used as a label on the main menu with a secret activation method, that displays some important system and program information. This could just be an ordinary label controlled with a function in mainwindow, but putting it in its own class provides a little bit of organization.
+    - **Uses**: <QLabel> <QObject> <QString>
 - clickdetector.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
-    - **Uses**:
+    - **Class/Namespace**: ClickDetectorClass
+    - **Purpose**: This class provides a way to detect if a widget has been clicked. It gets installed onto a widget with installEventFilter() and the clickDetected() signal can be connected to a slot to monitor clicks on that widget.
+    - **Uses**: <QObject>
 - bgwidget.h/.cpp
-    - **Class/Namespace**:
-    - **Purpose**:
-    - **Uses**:
+    - **Class/Namespace**: bgWidget
+    - **Purpose**: This is a custom implementation of the QOpenGLWidget. QOpenGLWidget is a generic widget (so, doesn't come with any specialized features like a label, button etc would) that provides GPU acceleration through openGL for everything drawn on it. This is naturally useful for drawing a fancy scrolling background animation on, because it offloads some of that animation work from the CPU to the GPU, making it more efficient. This custom widget specifically includes the code to draw said background animation onto itself. It just needs to be added to the window and a QTimer object needs to be connected to the animate() slot in order to run the animation. This is done in mainwindow class (see initbg() in mainwindow.cpp).
+    - **Uses**:<QWidget> <QOpenGLWidget> <QTimer> <QPixmap> <vector> "imgqueue.h"
+
 
 # Controllers
 
