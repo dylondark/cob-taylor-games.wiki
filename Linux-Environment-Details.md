@@ -4,17 +4,31 @@ This page details the Linux system used on the kiosk machine; how it is set up a
 
 The machine is running **Debian Linux 12 "Bookworm"** with (only) the **KDE Plasma** desktop environment. The kiosk user is called **user**, and the user and root passwords are the same (see Matt for the password). 
 
-# Dependencies
+# Initial Setup & Dependencies
 
-First, you must enable `sudo`, as Debian does not enable it out of the box. To do this, enter a root shell with the command `su -` and add the user account to the `sudo` group with the command `usermod -aG sudo user`. Then restart the machine.
+`sudo` is enabled on the machine. This must be done manually, as Debian does not enable it out of the box. To do this, enter a root shell with the command `su -` and add the user account to the `sudo` group with the command `usermod -aG sudo user`. Then restart the machine.
 
-Next, you must install the packages `git`, `libxcb-cursor0`, and `libxcb-cursor-dev`. You can do this with the command `sudo apt install git libxcb-cursor0 libxcb-cursor-dev`.
+The packages that must be installed manually from the package manager are `git`, `libxcb-cursor0`, and `libxcb-cursor-dev`. You can do this with the command `sudo apt install git libxcb-cursor0 libxcb-cursor-dev`.
 
-Finally, you must install Qt through the online installer. See [Installing Qt](https://github.com/dylondark/cob-taylor-games/wiki/Installing-Qt).
+Finally, Qt is installed through the online installer. See [Installing Qt](https://github.com/dylondark/cob-taylor-games/wiki/Installing-Qt).
 
-# Kioskapp Folder
+# Program Folders
+
+The two folders that need to be present on the machine are the **project folder** and the **kioskapp folder**. These should be located on the **Desktop**.
+
+![image](https://github.com/user-attachments/assets/62d8e609-5ebf-432f-a85b-2fa0e1f17d9d)
+
+## Project Folder
+
+This is a clone of the repository. It is necessary to have in order to retrieve files needed by the program. If setting a new system up, make sure to install the fonts in the **projectfonts** folder, along with everything in the **Initial Setup & Dependencies** section.
+
+## Kioskapp Folder
+
+![image](https://github.com/user-attachments/assets/2d076d7c-3ea6-43ae-9a07-daba751207b7)
 
 Files for the game are stored in the **kioskapp** folder on the **Desktop** (full path `/home/user/Desktop/kioskapp`). This folder is where the kiosk mode expects to find the executable, script to run the executable, and the files for the game. For more information see [General Usage Details](https://github.com/dylondark/cob-taylor-games/wiki/General-Usage-Details).
+
+To set this folder up, you need to copy the **gamefiles**, **menufiles**, **profanitycheck**, and **leaderboard** folders from the project folder to this folder, as well as download the executable and place it in this folder (see [General Usage Details](https://github.com/dylondark/cob-taylor-games/wiki/General-Usage-Details)), and create the **run.sh** script defined below in **Kiosk Environment**.
 
 # Kiosk Environment
 
