@@ -1,3 +1,5 @@
+This page details the general maintenance tasks for the display machine. For more in depth information concerning how to set up the machine for kiosk mode, see [Linux Environment Details](https://github.com/dylondark/cob-taylor-games/wiki/Linux-Environment-Details).
+
 # Exiting Kiosk
 The kiosk application can be exited by plugging in a keyboard to the machine and hitting **Ctrl+Q** on the menu of the display application. This will take you back to the login screen.
 
